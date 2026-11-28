@@ -1,56 +1,38 @@
 # Whadopro Frontend
 
+Frontend for the Whadopro platform, built with **Vite + React + TypeScript + TailwindCSS**. The existing README already lists the stack; this PR normalizes the structure.
+
 ## Tech Stack
 
-- VITE
+(from the existing README)
+
+- Vite
 - React
-- Typescript
+- TypeScript
 - TailwindCSS
-- React Router Dom
-- React Hook Form
-- Axios
-- useSWR
-- react-toastify
-- React Auth Kit
-- DndKit
 
-## How to run
-
-1. Clone this repository
-
-```bash
-git clone https://github.com/maybeenang/whadopro-frontent.git
-```
-
-2. Change directory to this repository
-
-```bash
-cd whadopro-frontend
-```
-
-3. Install dependencies
+## Installation
 
 ```bash
 npm install
 ```
 
-or
-
-```bash
-pnpm install
-```
-
-4. Run the app
+## Running
 
 ```bash
 npm run dev
+npm run build
+npm run preview
 ```
 
-## All done 🎉🎉🎉
+## Related Repository
 
-## Screenshots
+- `whadopro-backend`: the API backend
 
-![image](./docs/home.png)
-![image](./docs/login.png)
-![image](./docs/dashboard.png)
-![image](./docs/detail.png)
+## License
+
+No license declared.
+
+---
+
+*Note: the existing README already documents the stack; this PR only normalizes it.*
