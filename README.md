@@ -1,10 +1,8 @@
 # Whadopro Frontend
 
-Frontend for the Whadopro platform, built with **Vite + React + TypeScript + TailwindCSS**. The existing README already lists the stack; this PR normalizes the structure.
+Frontend for the Whadopro platform, built with **Vite + React + TypeScript + TailwindCSS**.
 
 ## Tech Stack
-
-(from the existing README)
 
 - Vite
 - React
@@ -32,7 +30,3 @@ npm run preview
 ## License
 
 No license declared.
-
----
-
-*Note: the existing README already documents the stack; this PR only normalizes it.*
