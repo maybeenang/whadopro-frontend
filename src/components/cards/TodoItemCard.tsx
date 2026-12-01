@@ -10,6 +10,7 @@ type TodoItemCardProps = {
     id: number;
     title: string;
     description: string;
+    date?: string;
   };
   id: number | UniqueIdentifier;
 };
@@ -45,7 +46,7 @@ const TodoItemCard = (props: TodoItemCardProps) => {
         <BsThreeDots className="text-white text-xl justify-self-end" />
       </div>
       <h1 className="text-white text-lg font-semibold">{props.data?.title}</h1>
-      <p className="text-white text-sm">{props.data?.title}</p>
+      <p className="text-white text-sm">{props.data?.description}</p>
       <div className="mt-4 flex justify-between items-center">
         <div className="flex items-center -space-x-4">
           <Avatar
@@ -63,7 +64,7 @@ const TodoItemCard = (props: TodoItemCardProps) => {
             src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1061&q=80"
           />
         </div>
-        <Chip value="12/12/2012" />
+        {props.data?.date && <Chip value={props.data.date.slice(0, 10)} />}
       </div>
     </div>
   );

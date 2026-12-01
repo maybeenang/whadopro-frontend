@@ -30,7 +30,7 @@ const BoardItemCard = (props: BoardItemCardProps) => {
 
       <div className="bg-secondary flex-[0.5] p-4 rounded-b-md text-white">
         <p>
-          {getTaskCount("riview") + getTaskCount("done")} / {totalTask} Tasks
+          {getTaskCount("review") + getTaskCount("done")} / {totalTask} Tasks
         </p>
         <div className="flex items-center justify-between">
           <div className="flex items-center">
