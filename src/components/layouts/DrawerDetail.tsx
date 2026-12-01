@@ -5,18 +5,13 @@ import {
   Typography,
 } from "@material-tailwind/react";
 import useDrawer from "../../hooks/useDrawer";
-import { useState } from "react";
 
-let toggleDrawer = () => {};
+let toggleDrawer: (showDrawer: boolean, data: unknown) => void = () => {};
 
 const DrawerDetail = () => {
   const { open, closeDrawer, openDrawer } = useDrawer();
 
-  const [data, setData] = useState({});
-
-  toggleDrawer = (showDrawer: boolean, data: unknown) => {
-    console.log("showDrawer", showDrawer);
-    setData(data as { nama: string });
+  toggleDrawer = (showDrawer: boolean) => {
     if (showDrawer) {
       openDrawer();
     } else {
